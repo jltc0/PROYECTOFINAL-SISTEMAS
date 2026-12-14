@@ -1,0 +1,15 @@
+## Reglas de auditoria - Cooperativa Veraguense (Reto 3)
+-w /etc/passwd -p wa -k identidad
+-w /etc/group -p wa -k identidad
+-w /etc/shadow -p wa -k identidad
+-w /etc/sudoers -p wa -k sudo_cambios
+-w /etc/sudoers.d/ -p wa -k sudo_cambios
+-w /usr/lib/cargo/bin/sudo -p x -k sudo_uso
+-w /etc/ssh/sshd_config -p wa -k ssh_config
+-w /etc/ssh/sshd_config.d/ -p wa -k ssh_config
+-w /etc/crontab -p wa -k cron
+-w /etc/cron.d/ -p wa -k cron
+-w /var/spool/cron/ -p wa -k cron
+-w /etc/apt/ -p wa -k parches
+-w /etc/docker/ -p wa -k docker
+-w /usr/bin/docker -p x -k docker

@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Sun Dec 13 21:22:02 2026 as: /usr/lib/nmap/nmap -sV -O -p- -oA final_srvlnx01 192.168.209.129
+Host: 192.168.209.129 ()	Status: Up
+Host: 192.168.209.129 ()	Ports: 22/open/tcp//ssh//OpenSSH 10.2p1 Ubuntu 2ubuntu3.8 (Ubuntu Linux; protocol 2.0)/, 8080/open/tcp//http//nginx 1.31.7/	Ignored State: closed (65533)	Seq Index: 258	IP ID Seq: All zeros
+# Nmap done at Sun Dec 13 21:22:29 2026 -- 1 IP address (1 host up) scanned in 27.41 seconds

@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Sun Dec 13 13:39:08 2026 as: /usr/lib/nmap/nmap -sV -O -p- -oA inicial_srvlnx01 192.168.209.129
+Host: 192.168.209.129 ()	Status: Up
+Host: 192.168.209.129 ()	Ports: 8080/open/tcp//http//nginx 1.20.2/	Ignored State: closed (65534)	Seq Index: 262	IP ID Seq: All zeros
+# Nmap done at Sun Dec 13 13:39:41 2026 -- 1 IP address (1 host up) scanned in 32.70 seconds

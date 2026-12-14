@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sun Dec 13 21:22:02 2026 as: /usr/lib/nmap/nmap -sV -O -p- -oA final_srvlnx01 192.168.209.129 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -O -p- -oA final_srvlnx01 192.168.209.129" start="1797214922" startstr="Sun Dec 13 21:22:02 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.129" addrtype="ipv4"/>
+<address addr="00:0C:29:12:08:8C" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1797214922" endtime="1797214949"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.129" addrtype="ipv4"/>
+<address addr="00:0C:29:12:08:8C" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="65533">
+<extrareasons reason="reset" count="65533" proto="tcp" ports="1-21,23-8079,8081-65535"/>
+</extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="10.2p1 Ubuntu 2ubuntu3.8" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:10.2p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="63"/><service name="http" product="nginx" version="1.31.7" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.31.7</cpe></service></port>
+</ports>
+<os><portused state="open" proto="tcp" portid="22"/>
+<portused state="closed" proto="tcp" portid="1"/>
+<portused state="closed" proto="udp" portid="33039"/>
+<osmatch name="Linux 4.15 - 5.19" accuracy="97" line="71007">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="97"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="97"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="Android 9 - 11 (Linux 4.9 - 4.14)" accuracy="93" line="34699">
+<osclass type="phone" vendor="Google" osfamily="Android" osgen="9.X" accuracy="93"><cpe>cpe:/o:google:android:9</cpe></osclass>
+<osclass type="phone" vendor="Google" osfamily="Android" osgen="10.X" accuracy="93"><cpe>cpe:/o:google:android:10</cpe></osclass>
+<osclass type="phone" vendor="Google" osfamily="Android" osgen="11.X" accuracy="93"><cpe>cpe:/o:google:android:11</cpe></osclass>
+<osclass type="phone" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 3.2 - 4.14" accuracy="93" line="68905">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:3</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 5.4 - 5.10" accuracy="93" line="72914">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="OpenWrt 21.02 (Linux 5.4)" accuracy="93" line="73083">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5.4</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 2.6.32 - 3.10" accuracy="93" line="60347">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:2.6</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:3</cpe></osclass>
+</osmatch>
+<osmatch name="OpenWrt 22.03 (Linux 5.10)" accuracy="93" line="73156">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5.10</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 2.6.32" accuracy="93" line="59132">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:2.6.32</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 5.10 - 5.19" accuracy="93" line="72453">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 6.0" accuracy="92" line="73210">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="6.X" accuracy="92"><cpe>cpe:/o:linux:linux_kernel:6.0</cpe></osclass>
+</osmatch>
+<osfingerprint fingerprint="OS:SCAN(V=7.99%E=4%D=12/13%OT=22%CT=1%CU=33039%PV=Y%DS=1%DC=D%G=Y%M=000C29%&#xa;OS:TM=6B1F52E5%P=x86_64-pc-linux-gnu)SEQ(SP=102%GCD=1%ISR=10D%TI=Z%CI=Z%II=&#xa;OS:I%TS=21)SEQ(SP=103%GCD=1%ISR=106%TI=Z%CI=Z%II=I%TS=22)SEQ(SP=104%GCD=1%I&#xa;OS:SR=108%TI=Z%CI=Z%II=I%TS=21)SEQ(SP=105%GCD=1%ISR=10B%TI=Z%CI=Z%II=I%TS=2&#xa;OS:1)SEQ(SP=FB%GCD=1%ISR=109%TI=Z%CI=Z%II=I%TS=21)OPS(O1=M5B4ST11NW9%O2=M5B&#xa;OS:4ST11NW9%O3=M5B4NNT11NW9%O4=M5B4ST11NW9%O5=M5B4ST11NW9%O6=M5B4ST11)WIN(W&#xa;OS:1=FE88%W2=FE88%W3=FE88%W4=FE88%W5=FE88%W6=FE88)ECN(R=Y%DF=Y%T=40%W=FAF0%&#xa;OS:O=M5B4NNSNW9%CC=Y%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(R=&#xa;OS:N)T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z%A&#xa;OS:=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=Y%D&#xa;OS:F=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%DF=N%T=40%IPL=164%UN=0%RIPL&#xa;OS:=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=40%CD=S)&#xa;"/>
+</os>
+<uptime seconds="2" lastboot="Sun Dec 13 21:22:27 2026"/>
+<distance value="1"/>
+<tcpsequence index="258" difficulty="Good luck!" values="F136873B,850248DA,17FA5BFE,3CC36A67,9CEDD377,5E975F40"/>
+<ipidsequence class="All zeros" values="0,0,0,0,0,0"/>
+<tcptssequence class="other" values="26FCB54E,C9959F88,5896A51A,39C46E01,21F6F9E6,2E9B86A7"/>
+<times srtt="591" rttvar="83" to="100000"/>
+</host>
+<runstats><finished time="1797214949" timestr="Sun Dec 13 21:22:29 2026" summary="Nmap done at Sun Dec 13 21:22:29 2026; 1 IP address (1 host up) scanned in 27.41 seconds" elapsed="27.41" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

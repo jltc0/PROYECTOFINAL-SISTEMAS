@@ -1,0 +1,23 @@
+services:
+  web:
+    image: nginxinc/nginx-unprivileged:1.20-alpine
+    ports:
+      - "8080:8080"
+    networks: [frontend]
+  db:
+    image: postgres:12.0
+    user: postgres
+    environment:
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes: [dbdata:/var/lib/postgresql/data]
+    networks: [backend]
+secrets:
+  db_password:
+    file: ./db_password.txt
+volumes:
+  dbdata:
+networks:
+  frontend:
+  backend:
+    internal: true

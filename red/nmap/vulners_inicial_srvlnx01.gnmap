@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Sun Dec 13 13:42:13 2026 as: /usr/lib/nmap/nmap -sV --script vulners -p 8080 -oA vulners_inicial_srvlnx01 192.168.209.129
+Host: 192.168.209.129 ()	Status: Up
+Host: 192.168.209.129 ()	Ports: 8080/open/tcp//http//nginx 1.20.2/
+# Nmap done at Sun Dec 13 13:42:22 2026 -- 1 IP address (1 host up) scanned in 9.16 seconds

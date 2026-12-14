@@ -1,0 +1,7 @@
+# Secretos: nunca se suben
+db_password.txt
+*.sql
+*.key
+*.pem
+id_*
+.env

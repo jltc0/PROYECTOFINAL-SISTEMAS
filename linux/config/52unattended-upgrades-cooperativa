@@ -1,0 +1,12 @@
+// Politica de parches - Cooperativa Veraguense de Ahorro (Reto 3)
+// Docker se excluye: su actualizacion reinicia los contenedores del sistema
+// de prestamos, por lo que se parchea manualmente en ventana de mantenimiento.
+Unattended-Upgrade::Package-Blacklist {
+    "docker-ce";
+    "docker-ce-cli";
+    "containerd.io";
+};
+Unattended-Upgrade::Remove-Unused-Dependencies "true";
+Unattended-Upgrade::Automatic-Reboot "true";
+Unattended-Upgrade::Automatic-Reboot-Time "03:00";
+Unattended-Upgrade::SyslogEnable "true";

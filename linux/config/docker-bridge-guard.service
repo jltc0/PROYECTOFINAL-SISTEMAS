@@ -1,0 +1,7 @@
+[Unit]
+Description=Vigila que los puentes de Docker conserven su IPv4 (control compensatorio)
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/docker-bridge-guard.sh

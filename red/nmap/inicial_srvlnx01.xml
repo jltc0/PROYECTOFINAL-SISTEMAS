@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sun Dec 13 13:39:08 2026 as: /usr/lib/nmap/nmap -sV -O -p- -oA inicial_srvlnx01 192.168.209.129 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -O -p- -oA inicial_srvlnx01 192.168.209.129" start="1797187148" startstr="Sun Dec 13 13:39:08 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.129" addrtype="ipv4"/>
+<address addr="00:0C:29:12:08:8C" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1797187150" endtime="1797187181"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.129" addrtype="ipv4"/>
+<address addr="00:0C:29:12:08:8C" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="65534">
+<extrareasons reason="reset" count="65534" proto="tcp" ports="1-8079,8081-65535"/>
+</extraports>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="63"/><service name="http" product="nginx" version="1.20.2" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx:1.20.2</cpe></service></port>
+</ports>
+<os><portused state="open" proto="tcp" portid="8080"/>
+<portused state="closed" proto="tcp" portid="1"/>
+<portused state="closed" proto="udp" portid="32726"/>
+<osmatch name="Linux 4.15 - 5.19" accuracy="97" line="71007">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="97"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="97"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="OpenWrt 22.03 (Linux 5.10)" accuracy="94" line="73156">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="94"><cpe>cpe:/o:linux:linux_kernel:5.10</cpe></osclass>
+</osmatch>
+<osmatch name="Android 9 - 11 (Linux 4.9 - 4.14)" accuracy="93" line="34699">
+<osclass type="phone" vendor="Google" osfamily="Android" osgen="9.X" accuracy="93"><cpe>cpe:/o:google:android:9</cpe></osclass>
+<osclass type="phone" vendor="Google" osfamily="Android" osgen="10.X" accuracy="93"><cpe>cpe:/o:google:android:10</cpe></osclass>
+<osclass type="phone" vendor="Google" osfamily="Android" osgen="11.X" accuracy="93"><cpe>cpe:/o:google:android:11</cpe></osclass>
+<osclass type="phone" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 2.6.32" accuracy="93" line="59132">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:2.6.32</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 5.10 - 5.19" accuracy="93" line="72453">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 3.2 - 4.14" accuracy="93" line="68905">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:3</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+</osmatch>
+<osmatch name="OpenWrt 21.02 (Linux 5.4)" accuracy="93" line="73083">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:5.4</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 2.6.32 - 3.10" accuracy="93" line="60347">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:2.6</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="3.X" accuracy="93"><cpe>cpe:/o:linux:linux_kernel:3</cpe></osclass>
+</osmatch>
+<osmatch name="Linux 5.4 - 5.10" accuracy="92" line="72914">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="92"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="MikroTik RouterOS 7.2 - 7.5 (Linux 5.6.3)" accuracy="92" line="92909">
+<osclass type="router" vendor="MikroTik" osfamily="RouterOS" osgen="7.X" accuracy="92"><cpe>cpe:/o:mikrotik:routeros:7</cpe></osclass>
+<osclass type="router" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="92"><cpe>cpe:/o:linux:linux_kernel:5.6.3</cpe></osclass>
+</osmatch>
+<osfingerprint fingerprint="OS:SCAN(V=7.99%E=4%D=12/13%OT=8080%CT=1%CU=32726%PV=Y%DS=1%DC=D%G=Y%M=000C2&#xa;OS:9%TM=6B1EE66D%P=x86_64-pc-linux-gnu)SEQ(SP=103%GCD=1%ISR=10A%TI=Z%CI=Z%I&#xa;OS:I=I%TS=22)SEQ(SP=103%GCD=1%ISR=10E%TI=Z%CI=Z%TS=21)SEQ(SP=104%GCD=1%ISR=&#xa;OS:105%TI=Z%CI=Z%II=I%TS=21)SEQ(SP=106%GCD=1%ISR=10C%TI=Z%CI=Z%TS=21)SEQ(SP&#xa;OS:=106%GCD=1%ISR=10E%TI=Z%CI=Z%II=I%TS=21)OPS(O1=M5B4ST11NW9%O2=M5B4ST11NW&#xa;OS:9%O3=M5B4NNT11NW9%O4=M5B4ST11NW9%O5=M5B4ST11NW9%O6=M5B4ST11)WIN(W1=FE88%&#xa;OS:W2=FE88%W3=FE88%W4=FE88%W5=FE88%W6=FE88)ECN(R=Y%DF=Y%T=3F%W=FAF0%O=M5B4N&#xa;OS:NSNW9%CC=Y%Q=)T1(R=Y%DF=Y%T=3F%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(R=N)T4(R=&#xa;OS:Y%DF=Y%T=3F%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=A&#xa;OS:R%O=%RD=0%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=Y%DF=Y%T=4&#xa;OS:0%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%DF=N%T=40%IPL=164%UN=0%RIPL=G%RID=&#xa;OS:G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=40%CD=S)&#xa;"/>
+</os>
+<uptime seconds="1" lastboot="Sun Dec 13 13:39:40 2026"/>
+<distance value="1"/>
+<tcpsequence index="262" difficulty="Good luck!" values="BD83082E,1987FECF,C7BF1FB,9B0C1D5A,E4D4682,80357589"/>
+<ipidsequence class="All zeros" values="0,0,0,0,0,0"/>
+<tcptssequence class="other" values="2E3207CD,E31944B2,D6943B7F,1BAD9AFC,644264FB,E42F5428"/>
+<times srtt="985" rttvar="189" to="100000"/>
+</host>
+<runstats><finished time="1797187181" timestr="Sun Dec 13 13:39:41 2026" summary="Nmap done at Sun Dec 13 13:39:41 2026; 1 IP address (1 host up) scanned in 32.70 seconds" elapsed="32.70" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

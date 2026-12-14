@@ -1,0 +1,12 @@
+Netid State  Recv-Q Send-Q         Local Address:Port Peer Address:PortProcess                                    
+udp   UNCONN 0      0                 127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=754,fd=18)) 
+udp   UNCONN 0      0              127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=754,fd=16)) 
+udp   UNCONN 0      0      192.168.209.129%ens33:68        0.0.0.0:*    users:(("systemd-network",pid=1116,fd=36))
+udp   UNCONN 0      0                  127.0.0.1:323       0.0.0.0:*    users:(("chronyd",pid=1310,fd=4))         
+udp   UNCONN 0      0                    0.0.0.0:5353      0.0.0.0:*    users:(("avahi-daemon",pid=1192,fd=12))   
+udp   UNCONN 0      0                      [::1]:323          [::]:*    users:(("chronyd",pid=1310,fd=5))         
+udp   UNCONN 0      0                       [::]:5353         [::]:*    users:(("avahi-daemon",pid=1192,fd=13))   
+tcp   LISTEN 0      4096           127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=754,fd=17)) 
+tcp   LISTEN 0      4096              127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=754,fd=19)) 
+tcp   LISTEN 0      4096                 0.0.0.0:8080      0.0.0.0:*    users:(("docker-proxy",pid=4143,fd=8))    
+tcp   LISTEN 0      4096                    [::]:8080         [::]:*    users:(("docker-proxy",pid=4149,fd=8))    

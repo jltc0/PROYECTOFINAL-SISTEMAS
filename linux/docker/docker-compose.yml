@@ -1,0 +1,26 @@
+# Stack Cooperativa Veraguense - versiones fijadas por digest (Reto 3)
+services:
+  web:
+    # nginx mainline 1.31.7 slim (Trivy: 10 HIGH, 0 CRITICAL)
+    image: nginxinc/nginx-unprivileged:1.31.7-alpine-slim@sha256:a8cb0f33d51fa107c96fd2bd3a71aaf564ec131e9d2bdf8700944f0ed8b170d7
+    ports:
+      - "8080:8080"
+    networks: [frontend]
+  db:
+    # PostgreSQL 17.12 (soporte hasta 2029)
+    image: postgres:17.12@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
+    user: postgres
+    environment:
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes: [dbdata:/var/lib/postgresql/data]
+    networks: [backend]
+secrets:
+  db_password:
+    file: ./db_password.txt
+volumes:
+  dbdata:
+networks:
+  frontend:
+  backend:
+    internal: true

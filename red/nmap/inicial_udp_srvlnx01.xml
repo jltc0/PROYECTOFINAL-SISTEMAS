@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sun Dec 13 13:30:26 2026 as: /usr/lib/nmap/nmap -sU -p 5353 -oA inicial_udp_srvlnx01 192.168.209.129 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sU -p 5353 -oA inicial_udp_srvlnx01 192.168.209.129" start="1797186626" startstr="Sun Dec 13 13:30:26 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="udp" protocol="udp" numservices="1" services="5353"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.129" addrtype="ipv4"/>
+<address addr="00:0C:29:12:08:8C" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1797186627" endtime="1797186627"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.129" addrtype="ipv4"/>
+<address addr="00:0C:29:12:08:8C" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="udp" portid="5353"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="zeroconf" method="table" conf="3"/></port>
+</ports>
+<times srtt="829" rttvar="5000" to="100000"/>
+</host>
+<runstats><finished time="1797186627" timestr="Sun Dec 13 13:30:27 2026" summary="Nmap done at Sun Dec 13 13:30:27 2026; 1 IP address (1 host up) scanned in 0.97 seconds" elapsed="0.97" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

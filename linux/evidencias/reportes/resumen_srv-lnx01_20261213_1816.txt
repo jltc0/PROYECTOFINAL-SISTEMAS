@@ -1,0 +1,7 @@
+=== Reporte de parches - srv-lnx01 - 2026-12-13 18:16 ===
+Paquetes pendientes: 57 (de seguridad: 5)
+Kernel en ejecución: 7.0.0-48-generic | Reinicio pendiente: no
+--- Imágenes de contenedor en ejecución ---
+nginxinc/nginx-unprivileged:1.20-alpine -> CRITICAL+HIGH: 28
+postgres:12.0 -> CRITICAL+HIGH: 424
+ESTADO: NO CUMPLE

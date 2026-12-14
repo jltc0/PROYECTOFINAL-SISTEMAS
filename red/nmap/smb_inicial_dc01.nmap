@@ -1,0 +1,21 @@
+# Nmap 7.99 scan initiated Sun Dec 13 16:28:50 2026 as: /usr/lib/nmap/nmap -p 445 --script smb-protocols,smb2-security-mode,smb-os-discovery -oA smb_inicial_dc01 192.168.209.10
+Nmap scan report for 192.168.209.10
+Host is up (0.00046s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 00:0C:29:1D:4F:C4 (VMware)
+
+Host script results:
+| smb-protocols: 
+|   dialects: 
+|     2.0.2
+|     2.1
+|     3.0
+|     3.0.2
+|_    3.1.1
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+# Nmap done at Sun Dec 13 16:28:51 2026 -- 1 IP address (1 host up) scanned in 0.75 seconds

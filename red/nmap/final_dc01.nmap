@@ -1,0 +1,38 @@
+# Nmap 7.99 scan initiated Sun Dec 13 21:03:14 2026 as: /usr/lib/nmap/nmap -sV -O -p- -oA final_dc01 192.168.209.10
+Nmap scan report for 192.168.209.10
+Host is up (0.00068s latency).
+Not shown: 65514 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+53/tcp    open  domain        Simple DNS Plus
+88/tcp    open  kerberos-sec  Microsoft Windows Kerberos (server time: 2026-12-14 02:05:06Z)
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+389/tcp   open  ldap          Microsoft Windows Active Directory LDAP (Domain: coop.local, Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds?
+464/tcp   open  kpasswd5?
+593/tcp   open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+636/tcp   open  tcpwrapped
+3268/tcp  open  ldap          Microsoft Windows Active Directory LDAP (Domain: coop.local, Site: Default-First-Site-Name)
+3269/tcp  open  tcpwrapped
+5357/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+9389/tcp  open  mc-nmf        .NET Message Framing
+49664/tcp open  msrpc         Microsoft Windows RPC
+49667/tcp open  msrpc         Microsoft Windows RPC
+49668/tcp open  msrpc         Microsoft Windows RPC
+50395/tcp open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+50399/tcp open  msrpc         Microsoft Windows RPC
+52012/tcp open  msrpc         Microsoft Windows RPC
+52046/tcp open  msrpc         Microsoft Windows RPC
+MAC Address: 00:0C:29:1D:4F:C4 (VMware)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|2016|11 (97%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2016 cpe:/o:microsoft:windows_11
+Aggressive OS guesses: Microsoft Windows Server 2022 (97%), Microsoft Windows Server 2016 (91%), Microsoft Windows 11 24H2 (90%), Microsoft Windows 11 21H2 (90%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+Service Info: Host: DC01; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec 13 21:05:58 2026 -- 1 IP address (1 host up) scanned in 163.59 seconds

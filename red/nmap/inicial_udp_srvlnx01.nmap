@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Sun Dec 13 13:30:26 2026 as: /usr/lib/nmap/nmap -sU -p 5353 -oA inicial_udp_srvlnx01 192.168.209.129
+Nmap scan report for 192.168.209.129
+Host is up (0.00083s latency).
+
+PORT     STATE         SERVICE
+5353/udp open|filtered zeroconf
+MAC Address: 00:0C:29:12:08:8C (VMware)
+
+# Nmap done at Sun Dec 13 13:30:27 2026 -- 1 IP address (1 host up) scanned in 0.97 seconds

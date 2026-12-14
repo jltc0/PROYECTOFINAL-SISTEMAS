@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Sun Dec 13 21:06:45 2026 as: /usr/lib/nmap/nmap -p 445 -&#45;script smb-protocols,smb2-security-mode -oA smb_final_dc01 192.168.209.10 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -p 445 -&#45;script smb-protocols,smb2-security-mode -oA smb_final_dc01 192.168.209.10" start="1797214005" startstr="Sun Dec 13 21:06:45 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="445"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.10" addrtype="ipv4"/>
+<address addr="00:0C:29:1D:4F:C4" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1797214006" endtime="1797214006"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.209.10" addrtype="ipv4"/>
+<address addr="00:0C:29:1D:4F:C4" addrtype="mac" vendor="VMware"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/></port>
+</ports>
+<hostscript><script id="smb2-security-mode" output="&#xa;  3.1.1: &#xa;    Message signing enabled and required"><table key="3.1.1">
+<elem>Message signing enabled and required</elem>
+</table>
+</script><script id="smb-protocols" output="&#xa;  dialects: &#xa;    2.0.2&#xa;    2.1&#xa;    3.0&#xa;    3.0.2&#xa;    3.1.1"><table key="dialects">
+<elem>2.0.2</elem>
+<elem>2.1</elem>
+<elem>3.0</elem>
+<elem>3.0.2</elem>
+<elem>3.1.1</elem>
+</table>
+</script></hostscript><times srtt="662" rttvar="3752" to="100000"/>
+</host>
+<runstats><finished time="1797214006" timestr="Sun Dec 13 21:06:46 2026" summary="Nmap done at Sun Dec 13 21:06:46 2026; 1 IP address (1 host up) scanned in 0.71 seconds" elapsed="0.71" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

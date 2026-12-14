@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Sun Dec 13 13:30:26 2026 as: /usr/lib/nmap/nmap -sU -p 5353 -oA inicial_udp_srvlnx01 192.168.209.129
+Host: 192.168.209.129 ()	Status: Up
+Host: 192.168.209.129 ()	Ports: 5353/open|filtered/udp//zeroconf///
+# Nmap done at Sun Dec 13 13:30:27 2026 -- 1 IP address (1 host up) scanned in 0.97 seconds

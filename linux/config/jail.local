@@ -1,0 +1,10 @@
+# fail2ban - Cooperativa Veraguense
+[DEFAULT]
+bantime  = 1h
+findtime = 10m
+maxretry = 5
+
+[sshd]
+enabled = true
+backend = systemd
+mode    = aggressive
