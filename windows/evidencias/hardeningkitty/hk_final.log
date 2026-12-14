@@ -1,0 +1,363 @@
+[*] 13/12/2026 20:59:41 - Starting HardeningKitty
+[*] 13/12/2026 20:59:41 - Getting machine information
+[*] Hostname: DC01
+[*] Domain: coop.local
+[*] Domain role: PrimaryDomainController
+[*] Install date: 12/11/2026 03:53:06
+[*] Last Boot Time: 12/13/2026 20:56:37
+[*] Uptime: 00:03:03.6445747
+[*] Windows: Microsoft Windows Server 2022 Standard Evaluation
+[*] Windows edition: ServerStandardEval
+[*] Windows version: 2009
+[*] Windows build: 20348.1.amd64fre.fe_release.210507-1500
+[*] System-locale: es-ES
+[*] Powershell Version: 5.1
+[*] 13/12/2026 20:59:45 - Language warning
+[?] 13/12/2026 20:59:45 - HardeningKitty was developed for the system language 'en-US'. This system uses 'es-ES' Language-dependent analyses can sometimes produce false results. Please create an issue if this occurs.
+[*] 13/12/2026 20:59:45 - Getting user information
+[*] Username: COOP\Administrador
+[*] Is Admin: True
+[$] 13/12/2026 20:59:45 - Finding list verified as official (signature valid). SHA-256: 3C1F8DB3897ABFC4EAC975A659F291DFDB691C0A335FE20F33C51FFB5DF10929
+[*] 13/12/2026 20:59:45 - Starting Category Account Policies
+ID 10000, Account lockout duration, Result=15, Recommended=15, Severity=Passed
+ID 10001, Account lockout threshold, Result=10, Recommended=10, Severity=Passed
+ID 10002, Reset account lockout counter, Result=15, Recommended=15, Severity=Passed
+ID 10100, Length of password history maintained, Result=24, Recommended=24, Severity=Passed
+ID 10101, Minimum password length, Result=14, Recommended=14, Severity=Passed
+ID 10102, Password must meet complexity requirements, Result=1, Recommended=1, Severity=Passed
+ID 10103, Store passwords using reversible encryption, Result=0, Recommended=0, Severity=Passed
+[*] 13/12/2026 20:59:46 - Starting Category Security Options
+ID 10200, Accounts: Limit local account use of blank passwords to console logon only, Result=1, Recommended=1, Severity=Passed
+ID 10201, Audit: Force audit policy subcategory settings to override audit policy category settings, Result=1, Recommended=1, Severity=Passed
+ID 10232, Domain controller: LDAP server channel binding token requirements, Result=2, Recommended=2, Severity=Passed
+ID 10233, Domain controller: LDAP server signing requirements, Result=2, Recommended=2, Severity=Passed
+ID 10202, Domain member: Digitally encrypt or sign secure channel data (always), Result=1, Recommended=1, Severity=Passed
+ID 10203, Domain member: Digitally encrypt secure channel data (when possible), Result=1, Recommended=1, Severity=Passed
+ID 10204, Domain member: Digitally sign secure channel data (when possible), Result=1, Recommended=1, Severity=Passed
+ID 10206, Domain member: Maximum machine account password age, Result=30, Recommended=30, Severity=Passed
+ID 10207, Domain member: Require strong (Windows 2000 or later) session key, Result=1, Recommended=1, Severity=Passed
+ID 10208, Interactive logon: Machine inactivity limit, Result=900, Recommended=900, Severity=Passed
+ID 10209, Interactive logon: Smart card removal behavior, Result=1, Recommended=1, Severity=Passed
+ID 10210, Microsoft network client: Digitally sign communications (always), Result=1, Recommended=1, Severity=Passed
+ID 10211, Microsoft network client: Send unencrypted password to third-party SMB servers, Result=0, Recommended=0, Severity=Passed
+ID 10212, Microsoft network server: Digitally sign communications (always), Result=1, Recommended=1, Severity=Passed
+ID 10213, Network access: Allow anonymous SID/Name translation, Result=0, Recommended=0, Severity=Passed
+ID 10214, Network access: Do not allow anonymous enumeration of SAM accounts, Result=1, Recommended=1, Severity=Passed
+ID 10215, Network access: Do not allow anonymous enumeration of SAM accounts and shares, Result=1, Recommended=1, Severity=Passed
+ID 10216, Network access: Restrict anonymous access to Named Pipes and Shares, Result=1, Recommended=1, Severity=Passed
+ID 10218, Network security: Allow LocalSystem NULL session fallback, Result=0, Recommended=0, Severity=Passed
+ID 10219, Network security: Do not store LAN Manager hash value on next password change, Result=1, Recommended=1, Severity=Passed
+ID 10220, Network security: LAN Manager authentication level, Result=5, Recommended=5, Severity=Passed
+ID 10221, Network security: LDAP client signing requirements, Result=1, Recommended=1, Severity=Passed
+ID 10222, Network security: Minimum session security for NTLM SSP based (including secure RPC) clients, Result=537395200, Recommended=537395200, Severity=Passed
+ID 10223, Network security: Minimum session security for NTLM SSP based (including secure RPC) servers, Result=537395200, Recommended=537395200, Severity=Passed
+ID 10224, System objects: Strengthen default permissions of internal system objects (e.g. Symbolic Links), Result=1, Recommended=1, Severity=Passed
+ID 10225, User Account Control: Admin Approval Mode for the Built-in Administrator account, Result=1, Recommended=1, Severity=Passed
+ID 10226, User Account Control: Behavior of the elevation prompt for administrators in Admin Approval Mode, Result=2, Recommended=2, Severity=Passed
+ID 10227, User Account Control: Behavior of the elevation prompt for standard users, Result=0, Recommended=0, Severity=Passed
+ID 10228, User Account Control: Detect application installations and prompt for elevation, Result=1, Recommended=1, Severity=Passed
+ID 10229, User Account Control: Only elevate UIAccess applications that are installed in secure locations, Result=1, Recommended=1, Severity=Passed
+ID 10230, User Account Control: Run all administrators in Admin Approval Mode, Result=1, Recommended=1, Severity=Passed
+ID 10231, User Account Control: Virtualize file and registry write failures to per-user locations, Result=1, Recommended=1, Severity=Passed
+[*] 13/12/2026 20:59:47 - Starting Category User Rights Assignment
+ID 10301, Access Credential Manager as a trusted caller, Result=, Recommended=, Severity=Passed
+ID 10302, Access this computer from the network, Result=NT AUTHORITY\Usuarios autentificados;BUILTIN\Administradores;NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS, Recommended=NT AUTHORITY\ENTERPRISE DOMAIN CONTROLLERS;BUILTIN\Administrators;NT AUTHORITY\Authenticated Users, Severity=Passed
+ID 10303, Act as part of the operating system, Result=, Recommended=, Severity=Passed
+ID 10304, Allow log on locally, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10324, Allow log on through Remote Desktop Services (DC), Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10305, Back up files and directories, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10306, Create a pagefile, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10307, Create a token object, Result=, Recommended=, Severity=Passed
+ID 10308, Create global objects, Result=NT AUTHORITY\SERVICIO LOCAL;NT AUTHORITY\Servicio de red;BUILTIN\Administradores;NT AUTHORITY\SERVICIO, Recommended=NT AUTHORITY\SERVICE;BUILTIN\Administrators;NT AUTHORITY\NETWORK SERVICE;NT AUTHORITY\LOCAL SERVICE, Severity=Passed
+ID 10309, Create permanent shared objects, Result=, Recommended=, Severity=Passed
+ID 10310, Debug programs, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10313, Enable computer and user accounts to be trusted for delegation, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10314, Force shutdown from a remote system, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10315, Impersonate a client after authentication, Result=NT AUTHORITY\SERVICIO LOCAL;NT AUTHORITY\Servicio de red;BUILTIN\Administradores;NT AUTHORITY\SERVICIO, Recommended=NT AUTHORITY\SERVICE;BUILTIN\Administrators;NT AUTHORITY\NETWORK SERVICE;NT AUTHORITY\LOCAL SERVICE, Severity=Passed
+ID 10316, Load and unload device drivers, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10317, Lock pages in memory, Result=, Recommended=, Severity=Passed
+ID 10319, Modify firmware environment values, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10320, Perform volume maintenance tasks, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10321, Profile single process, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10322, Restore files and directories, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+ID 10323, Take ownership of files or other objects, Result=BUILTIN\Administradores, Recommended=BUILTIN\Administrators, Severity=Passed
+[*] 13/12/2026 20:59:49 - Starting Category Advanced Audit Policy Configuration
+ID 10400, Credential Validation, Result=Failure, Recommended=Failure, Severity=Passed
+ID 10423, Kerberos Authentication Service, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10424, Kerberos Service Ticket Operations, Result=Failure, Recommended=Failure, Severity=Passed
+ID 10425, Computer Account Management, Result=Success, Recommended=Success, Severity=Passed
+ID 10426, Other Account Management Events, Result=Success, Recommended=Success, Severity=Passed
+ID 10401, Security Group Management, Result=Success, Recommended=Success, Severity=Passed
+ID 10402, User Account Management, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10403, Plug and Play Events, Result=Success, Recommended=Success, Severity=Passed
+ID 10404, Process Creation, Result=Success, Recommended=Success, Severity=Passed
+ID 10427, Directory Service Access, Result=Failure, Recommended=Failure, Severity=Passed
+ID 10428, Directory Service Changes, Result=Success, Recommended=Success, Severity=Passed
+ID 10405, Account Lockout, Result=Failure, Recommended=Failure, Severity=Passed
+ID 10406, Group Membership, Result=Success, Recommended=Success, Severity=Passed
+ID 10407, Logon, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10408, Other Logon/Logoff Events, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10409, Special Logon, Result=Success, Recommended=Success, Severity=Passed
+ID 10410, Detailed File Share, Result=Failure, Recommended=Failure, Severity=Passed
+ID 10411, File Share, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10412, Other Object Access Events, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10413, Removable Storage, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10414, Audit Policy Change, Result=Success, Recommended=Success, Severity=Passed
+ID 10415, Authentication Policy Change, Result=Success, Recommended=Success, Severity=Passed
+ID 10416, MPSSVC Rule-Level Policy Change, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10417, Other Policy Change Events, Result=Failure, Recommended=Failure, Severity=Passed
+ID 10418, Sensitive Privilege Use, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10419, Other System Events, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+ID 10420, Security State Change, Result=Success, Recommended=Success, Severity=Passed
+ID 10421, Security System Extension, Result=Success, Recommended=Success, Severity=Passed
+ID 10422, System Integrity, Result=Success and Failure, Recommended=Success and Failure, Severity=Passed
+[*] 13/12/2026 20:59:51 - Starting Category Windows Firewall
+ID 10501, EnableFirewall (Domain Profile, Policy), Result=1, Recommended=1, Severity=Passed
+ID 10503, Inbound Connections (Domain Profile, Policy), Result=1, Recommended=1, Severity=Passed
+ID 10505, Outbound Connections (Domain Profile, Policy), Result=0, Recommended=0, Severity=Passed
+ID 10515, EnableFirewall (Private Profile, Policy), Result=1, Recommended=1, Severity=Passed
+ID 10517, Inbound Connections (Private Profile, Policy), Result=1, Recommended=1, Severity=Passed
+ID 10519, Outbound Connections (Private Profile, Policy), Result=0, Recommended=0, Severity=Passed
+ID 10529, EnableFirewall (Public Profile, Policy), Result=1, Recommended=1, Severity=Passed
+ID 10531, Inbound Connections (Public Profile, Policy), Result=1, Recommended=1, Severity=Passed
+ID 10533, Outbound Connections (Public Profile, Policy), Result=0, Recommended=0, Severity=Passed
+[*] 13/12/2026 20:59:51 - Starting Category Administrative Templates: Control Panel
+ID 10600, Personalization: Prevent enabling lock screen camera, Result=1, Recommended=1, Severity=Passed
+ID 10601, Personalization: Prevent enabling lock screen slide show, Result=1, Recommended=1, Severity=Passed
+[*] 13/12/2026 20:59:51 - Starting Category MS Security Guide
+ID 10621, Configure SMB v1 client driver, Result=4, Recommended=4, Severity=Passed
+ID 10622, Configure SMB v1 server, Result=0, Recommended=0, Severity=Passed
+ID 10623, Enable Structured Exception Handling Overwrite Protection (SEHOP), Result=0, Recommended=0, Severity=Passed
+ID 10626, Limits print driver installation to Administrators, Result=1, Recommended=1, Severity=Passed
+ID 10624, NetBT NodeType configuration, Result=2, Recommended=2, Severity=Passed
+ID 10625, WDigest Authentication, Result=0, Recommended=0, Severity=Passed
+[*] 13/12/2026 20:59:51 - Starting Category MSS (Legacy)
+ID 10640, MSS: (DisableIPSourceRouting IPv6) IP source routing protection level (protects against packet spoofing), Result=2, Recommended=2, Severity=Passed
+ID 10641, MSS: (DisableIPSourceRouting) IP source routing protection level (protects against packet spoofing), Result=2, Recommended=2, Severity=Passed
+ID 10642, MSS: (EnableICMPRedirect) Allow ICMP redirects to override OSPF generated routes, Result=0, Recommended=0, Severity=Passed
+ID 10643, MSS: (NoNameReleaseOnDemand) Allow the computer to ignore NetBIOS name release requests except from WINS servers, Result=1, Recommended=1, Severity=Passed
+[*] 13/12/2026 20:59:51 - Starting Category Administrative Templates: Network
+ID 10650, DNS Client: Turn off multicast name resolution (LLMNR), Result=0, Recommended=0, Severity=Passed
+ID 10651, Lanman Workstation: Enable insecure guest logons, Result=0, Recommended=0, Severity=Passed
+ID 10653, Network Provider: Hardened UNC Paths (NETLOGON), Result=RequireMutualAuthentication=1,RequireIntegrity=1, Recommended=RequireMutualAuthentication=1,RequireIntegrity=1, Severity=Passed
+ID 10654, Network Provider: Hardened UNC Paths (SYSVOL), Result=RequireMutualAuthentication=1,RequireIntegrity=1, Recommended=RequireMutualAuthentication=1,RequireIntegrity=1, Severity=Passed
+[*] 13/12/2026 20:59:51 - Starting Category Administrative Templates: System
+ID 10670, Credentials Delegation: Encryption Oracle Remediation, Result=0, Recommended=0, Severity=Passed
+ID 10671, Credentials Delegation: Remote host allows delegation of non-exportable credentials, Result=1, Recommended=1, Severity=Passed
+ID 10672, Device Guard: Turn On Virtualization Based Security (Policy), Result=, Recommended=1, Severity=Medium
+ID 10673, Device Guard: Virtualization Based Protection of Code Integrity (Policy), Result=, Recommended=1, Severity=Medium
+ID 10674, Device Guard: Credential Guard Configuration (Policy), Result=, Recommended=0, Severity=Medium
+ID 10675, Device Guard: Select Platform Security Level (Policy), Result=, Recommended=1, Severity=Medium
+ID 10676, Device Guard: Secure Launch Configuration (Policy), Result=0, Recommended=1, Severity=Medium
+ID 10677, Device Guard: Require UEFI Memory Attributes Table (Policy), Result=, Recommended=1, Severity=Medium
+ID 10680, Early Launch Antimalware: Boot-Start Driver Initialization Policy, Result=3, Recommended=3, Severity=Passed
+ID 10681, Group Policy: Process even if the Group Policy objects have not changed, Result=0, Recommended=0, Severity=Passed
+ID 10682, Group Policy: Do not apply during periodic background processing, Result=0, Recommended=0, Severity=Passed
+ID 10685, Kernel DMA Protection: Enumeration policy for external devices incompatible with Kernel DMA Protection, Result=0, Recommended=0, Severity=Passed
+[*] 13/12/2026 20:59:51 - Starting Category Administrative Templates: Windows Components
+ID 10752, AutoPlay Policies: Disallow Autoplay for non-volume devices, Result=1, Recommended=1, Severity=Passed
+ID 10753, AutoPlay Policies: Set the default behavior for AutoRun, Result=1, Recommended=1, Severity=Passed
+ID 10754, AutoPlay Policies: Turn off Autoplay, Result=255, Recommended=255, Severity=Passed
+ID 10755, Biometrics: Facial Features: Configure enhanced anti-spoofing, Result=1, Recommended=1, Severity=Passed
+ID 10763, Event Log Service: Application: Specify the maximum log file size (KB), Result=32768, Recommended=32768, Severity=Passed
+ID 10764, Event Log Service: Security: Specify the maximum log file size (KB), Result=196608, Recommended=196608, Severity=Passed
+ID 10765, Event Log Service: System: Specify the maximum log file size (KB), Result=32768, Recommended=32768, Severity=Passed
+ID 10766, File Explorer: Configure Windows Defender SmartScreen, Result=1, Recommended=1, Severity=Passed
+ID 10767, File Explorer: Configure Windows Defender SmartScreen to warn and prevent bypass, Result=Block, Recommended=Block, Severity=Passed
+ID 10800, Internet Explorer: Prevent bypassing SmartScreen Filter warnings, Result=, Recommended=1, Severity=Medium
+ID 10801, Internet Explorer: Prevent bypassing SmartScreen Filter warnings about files that are not commonly downloaded from the Internet, Result=, Recommended=1, Severity=Medium
+ID 10802, Internet Explorer: Prevent managing SmartScreen Filter, Result=, Recommended=1, Severity=Medium
+ID 10803, Internet Explorer: Prevent per-user installation of ActiveX controls, Result=, Recommended=1, Severity=Medium
+ID 10804, Internet Explorer: Security Zones: Do not allow users to add/delete sites, Result=, Recommended=1, Severity=Medium
+ID 10805, Internet Explorer: Security Zones: Do not allow users to change policies, Result=, Recommended=1, Severity=Medium
+ID 10806, Internet Explorer: Security Zones: Use only machine settings, Result=, Recommended=1, Severity=Medium
+ID 10807, Internet Explorer: Specify use of ActiveX Installer Service for installation of ActiveX controls, Result=, Recommended=1, Severity=Medium
+ID 10808, Internet Explorer: Turn off Crash Detection, Result=, Recommended=1, Severity=Medium
+ID 10809, Internet Explorer: Turn off the Security Settings Check feature, Result=, Recommended=0, Severity=Medium
+ID 10810, Internet Explorer: Internet Control Panel: Prevent ignoring certificate errors, Result=, Recommended=1, Severity=Medium
+ID 10811, Internet Explorer: Internet Control Panel: Advanced Page: Allow software to run or install even if the signature is invalid, Result=, Recommended=0, Severity=Medium
+ID 10812, Internet Explorer: Internet Control Panel: Advanced Page: Check for server certificate revocation, Result=, Recommended=1, Severity=Medium
+ID 10813, Internet Explorer: Internet Control Panel: Advanced Page: Check for signatures on downloaded programs, Result=, Recommended=yes, Severity=Medium
+ID 10814, Internet Explorer: Internet Control Panel: Advanced Page: Do not allow ActiveX controls to run in Protected Mode when Enhanced Protected Mode is enabled, Result=, Recommended=1, Severity=Medium
+ID 10815, Internet Explorer: Internet Control Panel: Advanced Page: Turn off encryption support, Result=, Recommended=2560, Severity=Medium
+ID 10816, Internet Explorer: Internet Control Panel: Advanced Page: Turn on 64-bit tab processes when running in Enhanced Protected Mode on 64-bit versions of Windows, Result=, Recommended=1, Severity=Medium
+ID 10817, Internet Explorer: Internet Control Panel: Advanced Page: Turn on Enhanced Protected Mode, Result=, Recommended=PMEM, Severity=Medium
+ID 10818, Internet Explorer: Internet Control Panel: Security Page: Intranet Sites: Include all network paths (UNCs), Result=, Recommended=0, Severity=Medium
+ID 10819, Internet Explorer: Internet Control Panel: Security Page: Turn on certificate address mismatch warning, Result=, Recommended=1, Severity=Medium
+ID 10820, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Access data sources across domains, Result=, Recommended=3, Severity=Medium
+ID 10821, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow cut, copy or paste operations from the clipboard via script, Result=, Recommended=3, Severity=Medium
+ID 10822, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow drag and drop or copy and paste files, Result=, Recommended=3, Severity=Medium
+ID 10823, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow loading of XAML files, Result=, Recommended=3, Severity=Medium
+ID 10824, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow only approved domains to use ActiveX controls without prompt, Result=, Recommended=3, Severity=Medium
+ID 10825, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow only approved domains to use the TDC ActiveX control, Result=, Recommended=3, Severity=Medium
+ID 10826, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow scripting of Internet Explorer WebBrowser controls, Result=, Recommended=3, Severity=Medium
+ID 10827, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow script-initiated windows without size or position constraints, Result=, Recommended=3, Severity=Medium
+ID 10828, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow scriptlets, Result=, Recommended=3, Severity=Medium
+ID 10829, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow updates to status bar via script, Result=, Recommended=3, Severity=Medium
+ID 10830, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Allow VBScript to run in Internet Explorer, Result=, Recommended=3, Severity=Medium
+ID 10831, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Automatic prompting for file downloads, Result=, Recommended=3, Severity=Medium
+ID 10832, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Don't run antimalware programs against ActiveX controls, Result=, Recommended=0, Severity=Medium
+ID 10833, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Download signed ActiveX controls, Result=, Recommended=3, Severity=Medium
+ID 10834, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Download unsigned ActiveX controls, Result=, Recommended=3, Severity=Medium
+ID 10835, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Enable dragging of content from different domains across windows, Result=, Recommended=3, Severity=Medium
+ID 10836, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Enable dragging of content from different domains within a window, Result=, Recommended=3, Severity=Medium
+ID 10837, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Include local path when user is uploading files to a server, Result=, Recommended=3, Severity=Medium
+ID 10838, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Initialize and script ActiveX controls not marked as safe, Result=, Recommended=3, Severity=Medium
+ID 10839, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Java permissions, Result=, Recommended=0, Severity=Medium
+ID 10840, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Launching applications and files in an IFRAME, Result=, Recommended=3, Severity=Medium
+ID 10841, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Logon options, Result=, Recommended=65536, Severity=Medium
+ID 10842, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Navigate windows and frames across different domains, Result=, Recommended=3, Severity=Medium
+ID 10843, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Run .NET Framework-reliant components not signed with Authenticode, Result=, Recommended=3, Severity=Medium
+ID 10844, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Run .NET Framework-reliant components signed with Authenticode, Result=, Recommended=3, Severity=Medium
+ID 10845, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Show security warning for potentially unsafe files, Result=, Recommended=1, Severity=Medium
+ID 10846, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Turn on Cross-Site Scripting Filter, Result=, Recommended=0, Severity=Medium
+ID 10847, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Turn on Protected Mode, Result=, Recommended=0, Severity=Medium
+ID 10848, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Turn on SmartScreen Filter scan, Result=, Recommended=0, Severity=Medium
+ID 10849, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Use Pop-up Blocker, Result=, Recommended=0, Severity=Medium
+ID 10850, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Userdata persistence, Result=, Recommended=3, Severity=Medium
+ID 10851, Internet Explorer: Internet Control Panel: Security Page: Internet Zone: Web sites in less privileged Web content zones can navigate into this zone, Result=, Recommended=3, Severity=Medium
+ID 10852, Internet Explorer: Internet Control Panel: Security Page: Intranet Zone: Don't run antimalware programs against ActiveX controls, Result=, Recommended=0, Severity=Medium
+ID 10853, Internet Explorer: Internet Control Panel: Security Page: Intranet Zone: Initialize and script ActiveX controls not marked as safe, Result=, Recommended=3, Severity=Medium
+ID 10854, Internet Explorer: Internet Control Panel: Security Page: Intranet Zone: Java permissions, Result=, Recommended=65536, Severity=Medium
+ID 10855, Internet Explorer: Internet Control Panel: Security Page: Local Machine Zone: Don't run antimalware programs against ActiveX controls, Result=, Recommended=0, Severity=Medium
+ID 10856, Internet Explorer: Internet Control Panel: Security Page: Local Machine Zone: Java permissions, Result=, Recommended=0, Severity=Medium
+ID 10857, Internet Explorer: Internet Control Panel: Security Page: Locked-Down Internet Zone: Turn on SmartScreen Filter scan, Result=, Recommended=0, Severity=Medium
+ID 10858, Internet Explorer: Internet Control Panel: Security Page: Locked-Down Intranet Zone: Java permissions, Result=, Recommended=0, Severity=Medium
+ID 10859, Internet Explorer: Internet Control Panel: Security Page: Locked-Down Local Machine Zone: Java permissions, Result=, Recommended=0, Severity=Medium
+ID 10860, Internet Explorer: Internet Control Panel: Security Page: Locked-Down Restricted Sites Zone: Java permissions, Result=, Recommended=0, Severity=Medium
+ID 10861, Internet Explorer: Internet Control Panel: Security Page: Locked-Down Restricted Sites Zone: Turn on SmartScreen Filter scan, Result=, Recommended=0, Severity=Medium
+ID 10862, Internet Explorer: Internet Control Panel: Security Page: Locked-Down Trusted Sites Zone: Java permissions, Result=, Recommended=0, Severity=Medium
+ID 10863, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Access data sources across domains, Result=, Recommended=3, Severity=Medium
+ID 10864, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow active scripting, Result=, Recommended=3, Severity=Medium
+ID 10865, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow binary and script behaviors, Result=, Recommended=3, Severity=Medium
+ID 10866, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow cut, copy or paste operations from the clipboard via script, Result=, Recommended=3, Severity=Medium
+ID 10867, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow drag and drop or copy and paste files, Result=, Recommended=3, Severity=Medium
+ID 10868, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow file downloads, Result=, Recommended=3, Severity=Medium
+ID 10869, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow loading of XAML files, Result=, Recommended=3, Severity=Medium
+ID 10870, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow META REFRESH, Result=, Recommended=3, Severity=Medium
+ID 10871, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow only approved domains to use ActiveX controls without prompt, Result=, Recommended=3, Severity=Medium
+ID 10872, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow only approved domains to use the TDC ActiveX control, Result=, Recommended=3, Severity=Medium
+ID 10873, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow scripting of Internet Explorer WebBrowser controls, Result=, Recommended=3, Severity=Medium
+ID 10874, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow script-initiated windows without size or position constraints, Result=, Recommended=3, Severity=Medium
+ID 10875, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow scriptlets, Result=, Recommended=3, Severity=Medium
+ID 10876, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow updates to status bar via script, Result=, Recommended=3, Severity=Medium
+ID 10877, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Allow VBScript to run in Internet Explorer, Result=, Recommended=3, Severity=Medium
+ID 10878, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Automatic prompting for file downloads, Result=, Recommended=3, Severity=Medium
+ID 10879, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Don't run antimalware programs against ActiveX controls, Result=, Recommended=0, Severity=Medium
+ID 10880, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Download signed ActiveX controls, Result=, Recommended=3, Severity=Medium
+ID 10881, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Download unsigned ActiveX controls, Result=, Recommended=3, Severity=Medium
+ID 10882, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Enable dragging of content from different domains across windows, Result=, Recommended=3, Severity=Medium
+ID 10883, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Enable dragging of content from different domains within a window, Result=, Recommended=3, Severity=Medium
+ID 10884, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Include local path when user is uploading files to a server, Result=, Recommended=3, Severity=Medium
+ID 10885, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Initialize and script ActiveX controls not marked as safe, Result=, Recommended=3, Severity=Medium
+ID 10886, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Java permissions, Result=, Recommended=0, Severity=Medium
+ID 10887, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Launching applications and files in an IFRAME, Result=, Recommended=3, Severity=Medium
+ID 10888, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Logon options, Result=, Recommended=196608, Severity=Medium
+ID 10889, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Navigate windows and frames across different domains, Result=, Recommended=3, Severity=Medium
+ID 10890, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Run .NET Framework-reliant components not signed with Authenticode, Result=, Recommended=3, Severity=Medium
+ID 10891, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Run .NET Framework-reliant components signed with Authenticode, Result=, Recommended=3, Severity=Medium
+ID 10892, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Run ActiveX controls and plugins, Result=, Recommended=3, Severity=Medium
+ID 10893, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Script ActiveX controls marked safe for scripting, Result=, Recommended=3, Severity=Medium
+ID 10894, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Scripting of Java applets, Result=, Recommended=3, Severity=Medium
+ID 10895, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Show security warning for potentially unsafe files, Result=, Recommended=3, Severity=Medium
+ID 10896, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Turn on Cross-Site Scripting Filter, Result=, Recommended=0, Severity=Medium
+ID 10897, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Turn on Protected Mode, Result=, Recommended=0, Severity=Medium
+ID 10898, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Turn on SmartScreen Filter scan, Result=, Recommended=0, Severity=Medium
+ID 10899, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Use Pop-up Blocker, Result=, Recommended=0, Severity=Medium
+ID 10900, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Userdata persistence, Result=, Recommended=3, Severity=Medium
+ID 10901, Internet Explorer: Internet Control Panel: Security Page: Restricted Sites Zone: Web sites in less privileged Web content zones can navigate into this zone, Result=, Recommended=3, Severity=Medium
+ID 10902, Internet Explorer: Internet Control Panel: Security Page: Trusted Sites Zone: Don't run antimalware programs against ActiveX controls, Result=, Recommended=0, Severity=Medium
+ID 10903, Internet Explorer: Internet Control Panel: Security Page: Trusted Sites Zone: Initialize and script ActiveX controls not marked as safe, Result=, Recommended=3, Severity=Medium
+ID 10904, Internet Explorer: Internet Control Panel: Security Page: Trusted Sites Zone: Java permissions, Result=, Recommended=65536, Severity=Medium
+ID 10905, Internet Explorer: Security Features: Allow fallback to SSL 3.0 (Internet Explorer), Result=, Recommended=0, Severity=Medium
+ID 10906, Internet Explorer: Security Features: Add-on Management: Remove 'Run this time' button for outdated ActiveX controls in Internet Explorer, Result=, Recommended=0, Severity=Medium
+ID 10907, Internet Explorer: Security Features: Add-on Management: Turn off blocking of outdated ActiveX controls for Internet Explorer, Result=, Recommended=1, Severity=Medium
+ID 10908, Internet Explorer: Security Features: Consistent Mime Handling: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10909, Internet Explorer: Security Features: Consistent Mime Handling: Internet Explorer Processes explorer.exe, Result=, Recommended=1, Severity=Medium
+ID 10910, Internet Explorer: Security Features: Consistent Mime Handling: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10911, Internet Explorer: Security Features: Mime Sniffing Safety Feature: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10912, Internet Explorer: Security Features: Mime Sniffing Safety Feature: Internet Explorer Processes explore.exe, Result=, Recommended=1, Severity=Medium
+ID 10913, Internet Explorer: Security Features: Mime Sniffing Safety Feature: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10914, Internet Explorer: Security Features: MK Protocol Security Restriction: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10915, Internet Explorer: Security Features: MK Protocol Security Restriction: Internet Explorer Processes explorer.exe, Result=, Recommended=1, Severity=Medium
+ID 10916, Internet Explorer: Security Features: MK Protocol Security Restriction: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10917, Internet Explorer: Security Features: Notification bar: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10918, Internet Explorer: Security Features: Notification bar: Internet Explorer Processes explorer.exe, Result=, Recommended=1, Severity=Medium
+ID 10919, Internet Explorer: Security Features: Notification bar: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10920, Internet Explorer: Security Features: Protection From Zone Elevation: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10921, Internet Explorer: Security Features: Protection From Zone Elevation: Internet Explorer Processes explorer.exe, Result=, Recommended=1, Severity=Medium
+ID 10922, Internet Explorer: Security Features: Protection From Zone Elevation: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10923, Internet Explorer: Security Features: Restrict ActiveX Install: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10924, Internet Explorer: Security Features: Restrict ActiveX Install: Internet Explorer Processes explorer.exe, Result=, Recommended=1, Severity=Medium
+ID 10925, Internet Explorer: Security Features: Restrict ActiveX Install: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10926, Internet Explorer: Security Features: Restrict File Download: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10927, Internet Explorer: Security Features: Restrict File Download: Internet Explorer Processes explorer.exe, Result=, Recommended=1, Severity=Medium
+ID 10928, Internet Explorer: Security Features: Restrict File Download: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10929, Internet Explorer: Security Features: Scripted Window Security Restrictions: Internet Explorer Processes iexplore.exe, Result=, Recommended=1, Severity=Medium
+ID 10930, Internet Explorer: Security Features: Scripted Window Security Restrictions: Internet Explorer Processes explorer.exe, Result=, Recommended=1, Severity=Medium
+ID 10931, Internet Explorer: Security Features: Scripted Window Security Restrictions: Internet Explorer Processes (Reserved), Result=, Recommended=1, Severity=Medium
+ID 10972, Microsoft Defender Antivirus: Configure detection for potentially unwanted applications, Result=1, Recommended=1, Severity=Passed
+ID 10998, Microsoft Defender Antivirus: MAPS: Configure the 'Block at First Sight' feature, Result=0, Recommended=0, Severity=Passed
+ID 10973, Microsoft Defender Antivirus: MAPS: Join Microsoft MAPS, Result=2, Recommended=2, Severity=Passed
+ID 10974, Microsoft Defender Antivirus: MAPS: Send file samples when further analysis is required, Result=1, Recommended=1, Severity=Passed
+ID 10977, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: Attack Surface Reduction rules, Result=1, Recommended=1, Severity=Passed
+ID 10978, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block executable content from email client and webmail (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11028, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block executable content from email client and webmail, Result=1, Recommended=1, Severity=Passed
+ID 10979, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block all Office applications from creating child processes (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11029, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block all Office applications from creating child processes, Result=1, Recommended=1, Severity=Passed
+ID 10980, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Office applications from creating executable content (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11030, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Office applications from creating executable content, Result=1, Recommended=1, Severity=Passed
+ID 10981, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Office applications from injecting code into other processes (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11016, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Office applications from injecting code into other processes, Result=1, Recommended=1, Severity=Passed
+ID 10982, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block JavaScript or VBScript from launching downloaded executable content (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11020, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block JavaScript or VBScript from launching downloaded executable content, Result=1, Recommended=1, Severity=Passed
+ID 10983, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block execution of potentially obfuscated scripts (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11021, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block execution of potentially obfuscated scripts, Result=1, Recommended=1, Severity=Passed
+ID 10984, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Win32 API calls from Office macros (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11022, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Win32 API calls from Office macros, Result=1, Recommended=1, Severity=Passed
+ID 10985, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block executable files from running unless they meet a prevalence, age, or trusted list criterion (Policy), Result=0, Recommended=0, Severity=Passed
+ID 11023, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block executable files from running unless they meet a prevalence, age, or trusted list criterion, Result=0, Recommended=0, Severity=Passed
+ID 10986, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Use advanced protection against ransomware (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11024, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Use advanced protection against ransomware, Result=1, Recommended=1, Severity=Passed
+ID 10987, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block credential stealing from the Windows local security authority subsystem (lsass.exe) (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11025, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block credential stealing from the Windows local security authority subsystem (lsass.exe), Result=1, Recommended=1, Severity=Passed
+ID 10988, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block process creations originating from PSExec and WMI commands (Policy), Result=0, Recommended=0, Severity=Passed
+ID 11026, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block process creations originating from PSExec and WMI commands, Result=0, Recommended=0, Severity=Passed
+ID 10989, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block untrusted and unsigned processes that run from USB (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11027, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block untrusted and unsigned processes that run from USB, Result=1, Recommended=1, Severity=Passed
+ID 10990, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Office communication application from creating child processes (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11028, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Office communication application from creating child processes, Result=1, Recommended=1, Severity=Passed
+ID 10991, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Adobe Reader from creating child processes (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11029, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block Adobe Reader from creating child processes, Result=1, Recommended=1, Severity=Passed
+ID 10992, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block persistence through WMI event subscription (Policy), Result=1, Recommended=1, Severity=Passed
+ID 11030, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: ASR: Block persistence through WMI event subscription, Result=1, Recommended=1, Severity=Passed
+ID 10993, Microsoft Defender Antivirus: Microsoft Defender Exploit Guard: Network Protection: Prevent users and apps from accessing dangerous websites, Result=1, Recommended=1, Severity=Passed
+ID 10999, Microsoft Defender Antivirus: MpEngine: Select cloud protection level, Result=2, Recommended=2, Severity=Passed
+ID 11013, Microsoft Defender Antivirus: Real-time Protection: Scan all downloaded files and attachments, Result=0, Recommended=0, Severity=Passed
+ID 11014, Microsoft Defender Antivirus: Real-time Protection: Turn off real-time protection, Result=0, Recommended=0, Severity=Passed
+ID 11015, Microsoft Defender Antivirus: Real-time Protection: Turn on behavior monitoring (Policy), Result=0, Recommended=0, Severity=Passed
+ID 11031, Microsoft Defender Antivirus: Real-time Protection: Turn on script scanning, Result=0, Recommended=0, Severity=Passed
+ID 10976, Microsoft Defender Antivirus: Scan: Scan removable drives, Result=0, Recommended=0, Severity=Passed
+ID 10960, Remote Desktop Connection Client: Do not allow passwords to be saved, Result=1, Recommended=1, Severity=Passed
+ID 10961, Remote Desktop Session Host: Device and Resource Redirection: Do not allow drive redirection, Result=1, Recommended=1, Severity=Passed
+ID 10962, Remote Desktop Session Host: Security: Always prompt for password upon connection, Result=1, Recommended=1, Severity=Passed
+ID 10963, Remote Desktop Session Host: Security: Require secure RPC communication, Result=1, Recommended=1, Severity=Passed
+ID 10964, Remote Desktop Session Host: Security: Set client connection encryption level, Result=3, Recommended=3, Severity=Passed
+ID 10970, RSS Feeds: Prevent downloading of enclosures, Result=1, Recommended=1, Severity=Passed
+ID 10971, Search: Allow indexing of encrypted files, Result=0, Recommended=0, Severity=Passed
+ID 11001, Windows Ink Workspace: Allow Windows Ink Workspace, Result=1, Recommended=1, Severity=Passed
+ID 11002, Windows Installer: Allow user control over installs, Result=0, Recommended=0, Severity=Passed
+ID 11003, Windows Installer: Always install with elevated privileges, Result=0, Recommended=0, Severity=Passed
+ID 11004, Windows Logon Options: Sign-in and lock last interactive user automatically after a restart, Result=1, Recommended=1, Severity=Passed
+ID 11005, Windows PowerShell: Turn on PowerShell Script Block Logging, Result=1, Recommended=1, Severity=Passed
+ID 11006, Windows PowerShell: Turn on PowerShell Script Block Logging (Invocation), Result=0, Recommended=0, Severity=Passed
+ID 11007, WinRM Client: Allow Basic authentication, Result=0, Recommended=0, Severity=Passed
+ID 11008, WinRM Client: Allow unencrypted traffic, Result=0, Recommended=0, Severity=Passed
+ID 11009, WinRM Client: Disallow Digest authentication, Result=0, Recommended=0, Severity=Passed
+ID 11010, WinRM Service: Allow Basic authentication, Result=0, Recommended=0, Severity=Passed
+ID 11011, WinRM Service: Allow unencrypted traffic, Result=0, Recommended=0, Severity=Passed
+ID 11012, WinRM Service: Disallow WinRM from storing RunAs credentials, Result=1, Recommended=1, Severity=Passed
+[*] 13/12/2026 20:59:57 - HardeningKitty prepares the report
+[*] 13/12/2026 21:00:00 - Report done
+[*] 13/12/2026 21:00:00 - Your HardeningKitty score is: 4.42. HardeningKitty Statistics: Total checks: 328 - Passed: 190, Low: 0, Medium: 138, High: 0.
+[*] 13/12/2026 21:00:00 - HardeningKitty is done
