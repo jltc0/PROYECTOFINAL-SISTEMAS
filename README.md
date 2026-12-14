@@ -5,9 +5,8 @@ Caso: Cooperativa Veragüense de Ahorro — gestión de vulnerabilidades y parch
 ## Integrantes y roles
 | Integrante | Rol |
 |---|---|
-| Integrante 1 | Arquitecto/a de infraestructura |
-| Integrante 2 | Especialista Windows |
-| Integrante 3 | Especialista Linux y automatización |
+| Integrante 1 | Arquitecto/a de infraestructura, Especialista Windows, Especialista Linux y automatización |
+
 
 ## Laboratorio (VMware Workstation, red NAT 192.168.209.0/24)
 | VM | Sistema | IP | Función |
